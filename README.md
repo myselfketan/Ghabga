@@ -1,7 +1,10 @@
-# Ghabga — automated expense & account tracking (Android)
+# Ghabga – Offline SMS Expense Tracker for Android
 
-Ghabga reads **transactional SMS on the device** and turns them into categorised transactions,
-balances, bills, card dues and trip bookings — with no manual entry and no uploads.
+**Developed by Ketan Pravin Kini**
+
+Ghabga is a fully **offline** Android app that reads **transactional SMS on the device** and turns them into
+categorised transactions, balances, bills, card dues and trip bookings — with no manual entry, no uploads
+and no internet permission.
 
 ## Download
 
